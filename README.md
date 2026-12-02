@@ -21,8 +21,6 @@
 
 I'm an AI and Machine Learning Engineer interested in building reliable, useful AI products. I work across machine learning, computer vision, generative AI, and agentic systems.
 
-Currently a Software Engineer Intern at **A3 Services**.
-
 ## Focus & tools
 
 - **AI:** LLMs, RAG, embeddings, vector search, LangChain, LangGraph, FAISS, Ollama
