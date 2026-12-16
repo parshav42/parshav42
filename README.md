@@ -25,7 +25,7 @@ I'm an AI and Machine Learning Engineer interested in building reliable, useful 
 
 - **AI:** LLMs, RAG, embeddings, vector search, LangChain, LangGraph, FAISS, Ollama
 - **ML:** PyTorch, scikit-learn, EfficientNet
-- **Engineering:** Python, C++, FastAPI, Docker, Git, Linux, PostgreSQL
+- **Engineering:** Python, C++, FastAPI, Docker, Git, Linux, PostgreSQL,MEM0
 
 ## Education
 
